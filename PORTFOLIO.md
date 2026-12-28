@@ -1,0 +1,1 @@
+With Juan Alvarez, I explored how a robotic partner could adjust its motion during a shared table carry. I connected expression scores to the simulated follower’s controller and worked on paired analysis of trust and workload.
